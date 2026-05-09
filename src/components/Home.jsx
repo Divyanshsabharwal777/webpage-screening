@@ -97,9 +97,25 @@ const Home = () => {
           </div>
           
           {/* Card 1 */}
-          <div className="glass-card trendy-card trendy-card-left">
+          <div className="trendy-card-wrapper trendy-card-left">
             <img src="/Plant2.png" alt="Trendy Plant 1" className="trendy-image left-image" />
-            <div className="trendy-content">
+            <svg className="trendy-card-bg" viewBox="0 0 1619 526" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <clipPath id="trendyClip1" transform="translate(40 40)">
+                  <rect x="1" y="1" width="1617" height="524" rx="150" />
+                </clipPath>
+                <linearGradient id="trendyStroke1" x1="83.9376" y1="62.0365" x2="337.159" y2="861.232" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#FFFFFF" stopOpacity="0.27" />
+                  <stop offset="0.615" stopColor="#FFFFFF" stopOpacity="0" />
+                  <stop offset="1" stopColor="#FFFFFF" stopOpacity="0.33" />
+                </linearGradient>
+              </defs>
+              <foreignObject x="-40" y="-40" width="1699" height="606">
+                <div xmlns="http://www.w3.org/1999/xhtml" style={{ backdropFilter: 'blur(20px)', WebkitBackdropFilter: 'blur(20px)', clipPath: 'url(#trendyClip1)', height: '100%', width: '100%' }}></div>
+              </foreignObject>
+              <rect x="1" y="1" width="1617" height="524" rx="150" fill="white" fillOpacity="0.05" stroke="url(#trendyStroke1)" strokeWidth="2" />
+            </svg>
+            <div className="trendy-content trendy-content-left">
               <h3>For Your Desks Decorations</h3>
               <p className="trendy-desc">I recently added a beautiful desk decoration plant to my workspace, and it has made such a positive difference!</p>
               <div className="trendy-price-row">
@@ -115,8 +131,25 @@ const Home = () => {
           </div>
 
           {/* Card 2 */}
-          <div className="glass-card trendy-card trendy-card-right">
-            <div className="trendy-content">
+          <div className="trendy-card-wrapper trendy-card-right">
+            <img src="/Plant3.png" alt="Trendy Plant 2" className="trendy-image right-image" />
+            <svg className="trendy-card-bg" viewBox="0 0 1619 526" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <clipPath id="trendyClip2" transform="translate(40 40)">
+                  <rect x="1" y="1" width="1617" height="524" rx="150" />
+                </clipPath>
+                <linearGradient id="trendyStroke2" x1="83.9376" y1="62.0365" x2="337.159" y2="861.232" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#FFFFFF" stopOpacity="0.27" />
+                  <stop offset="0.615" stopColor="#FFFFFF" stopOpacity="0" />
+                  <stop offset="1" stopColor="#FFFFFF" stopOpacity="0.33" />
+                </linearGradient>
+              </defs>
+              <foreignObject x="-40" y="-40" width="1699" height="606">
+                <div xmlns="http://www.w3.org/1999/xhtml" style={{ backdropFilter: 'blur(20px)', WebkitBackdropFilter: 'blur(20px)', clipPath: 'url(#trendyClip2)', height: '100%', width: '100%' }}></div>
+              </foreignObject>
+              <rect x="1" y="1" width="1617" height="524" rx="150" fill="white" fillOpacity="0.05" stroke="url(#trendyStroke2)" strokeWidth="2" />
+            </svg>
+            <div className="trendy-content trendy-content-right">
               <h3>For Your Desks Decorations</h3>
               <p className="trendy-desc">The greenery adds a touch of nature and serenity to my desk, making it feel<br/>more inviting and calming</p>
               <div className="trendy-price-row">
@@ -129,7 +162,6 @@ const Home = () => {
                 </button>
               </div>
             </div>
-            <img src="/Plant3.png" alt="Trendy Plant 2" className="trendy-image right-image" />
           </div>
         </section>
       </div>
